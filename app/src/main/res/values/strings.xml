@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">MyApplication</string>
+    <string name="default_web_client_id">819422694618-ato42pjrrnrp1d23p8suo30aknjhbb2e.apps.googleusercontent.com</string>
+    <string name="welcome">WELCOME, PLAYER</string>
+    <string name="initialize">INITIALIZE</string>
+    <string name="register">REGISTER</string>
+    <string name="forgot_pass">Forgot password?</string>
+    <string name="guest">Continue as Guest (Rank E)</string>
+
+    <string name="login_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="or_text">or</string>
+    <string name="continue_google">CONTINUE WITH GOOGLE</string>
+</resources>

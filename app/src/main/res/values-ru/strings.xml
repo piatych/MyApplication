@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">MyApplication</string>
+    <string name="welcome">ДОБРО ПОЖАЛОВАТЬ, ИГРОК</string>
+    <string name="initialize">ИНИЦИАЛИЗАЦИЯ</string>
+    <string name="register">РЕГИСТРАЦИЯ</string>
+    <string name="forgot_pass">Забыли пароль?</string>
+    <string name="guest">Продолжить как Гость (Ранг E)</string>
+
+    <string name="login_hint">Почта</string>
+    <string name="password_hint">Пароль</string>
+    <string name="or_text">или</string>
+    <string name="continue_google">ВОЙТИ ЧЕРЕЗ GOOGLE</string>
+</resources>
